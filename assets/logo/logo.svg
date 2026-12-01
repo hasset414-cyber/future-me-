@@ -1,0 +1,26 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 260 64"
+     role="img"
+     aria-labelledby="title">
+  <title id="title">Future Me</title>
+
+  <g fill="none" stroke="#174B3A"
+     stroke-width="2.4" stroke-linecap="round">
+    <path d="M23 43V18h24"/>
+    <path d="M23 30h17"/>
+    <path d="M23 18l17 25"/>
+    <path d="M13 47c10-2 20-2 30 0"/>
+  </g>
+
+  <text x="59" y="43"
+        font-family="Georgia,serif"
+        font-size="35"
+        font-weight="bold"
+        fill="#174B3A">future</text>
+
+  <text x="163" y="43"
+        font-family="Georgia,serif"
+        font-size="35"
+        fill="#C77D60">me.</text>
+</svg>
