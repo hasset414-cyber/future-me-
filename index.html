@@ -1,0 +1,412 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description"
+    content="Discover scholarships, internships, fellowships and exchange opportunities with Future Me.">
+
+  <meta name="theme-color" content="#F7F5EF">
+
+  <title>Future Me — Discover What's Possible</title>
+
+  <link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+  <header class="header">
+    <nav class="navbar container" aria-label="Main navigation">
+
+      <a href="#home" class="brand">
+        <img src="assets/logo/logo.svg" alt="Future Me">
+      </a>
+
+      <button class="menu-toggle"
+        id="menuToggle"
+        aria-label="Open navigation"
+        aria-expanded="false"
+        aria-controls="navLinks">
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#discover">Explore</a></li>
+        <li><a href="#about">Our mission</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <a href="#discover" class="nav-cta">
+        Find opportunities <span>↗</span>
+      </a>
+
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+
+    <section class="hero container" id="home">
+
+      <div class="hero-content">
+
+        <span class="eyebrow">
+          A WORLD OF OPPORTUNITIES
+        </span>
+
+        <h1>
+          Your next chapter
+          starts <em>here.</em>
+        </h1>
+
+        <p class="hero-description">
+          The opportunities you need to move forward,
+          discover your potential and create your own future.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#discover" class="button button-primary">
+            Discover opportunities <span>↗</span>
+          </a>
+
+          <a href="#about" class="text-link">
+            Our story →
+          </a>
+        </div>
+
+        <div class="hero-note">
+          <span class="status-dot"></span>
+          A platform for ambitious young people.
+        </div>
+
+      </div>
+
+      <div class="hero-visual">
+
+        <img
+          src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1100"
+          alt="Students on a university campus"
+          class="hero-image">
+
+        <div class="hero-sticker">
+          <span>YOUR FUTURE</span>
+          <strong>Has no limits.</strong>
+        </div>
+
+        <div class="hero-index">01 / DISCOVER</div>
+
+      </div>
+
+    </section>
+
+    <!-- INTRO STRIP -->
+
+    <section class="intro-strip">
+      <div class="container intro-inner">
+        <span>DISCOVER</span>
+        <span class="strip-star">✳</span>
+        <span>EXPLORE</span>
+        <span class="strip-star">✳</span>
+        <span>GROW</span>
+        <span class="strip-star">✳</span>
+        <span>MOVE FORWARD</span>
+      </div>
+    </section>
+
+    <!-- CATEGORIES -->
+
+    <section class="section categories" id="categories">
+
+      <div class="container">
+
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">EXPLORE YOUR POSSIBILITIES</span>
+            <h2>Where will you go next?</h2>
+          </div>
+
+          <p>
+            Different paths. New experiences.
+            Opportunities waiting to be discovered.
+          </p>
+        </div>
+
+        <div class="category-grid">
+
+          <button class="category-card" data-category="Scholarship">
+            <span class="category-number">01</span>
+            <span class="category-symbol">✳</span>
+            <h3>Scholarships</h3>
+            <p>Find funding for your education.</p>
+            <span class="category-arrow">↗</span>
+          </button>
+
+          <button class="category-card" data-category="Internship">
+            <span class="category-number">02</span>
+            <span class="category-symbol">⌘</span>
+            <h3>Internships</h3>
+            <p>Build experience and practical skills.</p>
+            <span class="category-arrow">↗</span>
+          </button>
+
+          <button class="category-card" data-category="Exchange">
+            <span class="category-number">03</span>
+            <span class="category-symbol">◎</span>
+            <h3>Exchanges</h3>
+            <p>Discover international experiences.</p>
+            <span class="category-arrow">↗</span>
+          </button>
+
+          <button class="category-card" data-category="Fellowship">
+            <span class="category-number">04</span>
+            <span class="category-symbol">✧</span>
+            <h3>Fellowships</h3>
+            <p>Explore opportunities for growth.</p>
+            <span class="category-arrow">↗</span>
+          </button>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- DISCOVERY -->
+
+    <section class="section discovery" id="discover">
+
+      <div class="container">
+
+        <div class="discovery-heading">
+          <div>
+            <span class="eyebrow">THE OPPORTUNITY DESK</span>
+            <h2>Find your next opportunity.</h2>
+            <p>
+              Explore possibilities that could shape your next chapter.
+            </p>
+          </div>
+
+          <span class="discovery-label">
+            FUTURE ME / EXPLORE
+          </span>
+        </div>
+
+        <!-- SEARCH -->
+
+        <div class="search-panel">
+
+          <div class="search-field">
+            <span>⌕</span>
+            <input
+              type="search"
+              id="searchInput"
+              placeholder="Search by title, country or keyword..."
+              aria-label="Search opportunities">
+          </div>
+
+          <div class="filter-field">
+            <label for="categoryFilter">CATEGORY</label>
+            <select id="categoryFilter">
+              <option value="All">All opportunities</option>
+              <option value="Scholarship">Scholarships</option>
+              <option value="Internship">Internships</option>
+              <option value="Exchange">Exchange programs</option>
+              <option value="Fellowship">Fellowships</option>
+            </select>
+          </div>
+
+          <div class="filter-field">
+            <label for="sortFilter">SORT BY</label>
+            <select id="sortFilter">
+              <option value="featured">Featured</option>
+              <option value="deadline">Nearest deadline</option>
+              <option value="latest">Recently added</option>
+            </select>
+          </div>
+
+        </div>
+
+        <div class="results-heading">
+          <div>
+            <span class="eyebrow">YOUR DISCOVERY STARTS HERE</span>
+            <h3>Explore opportunities</h3>
+          </div>
+
+          <span id="resultCount" aria-live="polite">Loading...</span>
+        </div>
+
+        <div class="filter-chips" id="filterChips">
+          <button class="filter-chip active" data-category="All">All</button>
+          <button class="filter-chip" data-category="Scholarship">Scholarships</button>
+          <button class="filter-chip" data-category="Internship">Internships</button>
+          <button class="filter-chip" data-category="Exchange">Exchanges</button>
+          <button class="filter-chip" data-category="Fellowship">Fellowships</button>
+        </div>
+
+        <div class="opportunity-grid" id="opportunityGrid">
+
+          <div class="loading-state">
+            Preparing opportunities...
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- EDITORIAL FEATURE -->
+
+    <section class="editorial-section">
+      <div class="container editorial-layout">
+
+        <div class="editorial-image">
+          <img
+            src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?w=1000"
+            alt="Students learning together">
+        </div>
+
+        <div class="editorial-content">
+          <span class="eyebrow">MORE THAN JUST FINDING AN OPPORTUNITY</span>
+
+          <h2>Sometimes, all it takes is knowing where to look.</h2>
+
+          <p>
+            Finding an opportunity is one thing.
+            Understanding its requirements and knowing where
+            to begin is another.
+          </p>
+
+          <p>
+            Future Me brings discovery and useful application
+            information together, making opportunities easier
+            to understand and explore.
+          </p>
+
+          <a href="#discover" class="button button-primary">
+            Start exploring ↗
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+
+    <section class="section about" id="about">
+      <div class="container about-layout">
+
+        <div>
+          <span class="eyebrow">WHY FUTURE ME EXISTS</span>
+          <h2>Big opportunities should be easier to discover.</h2>
+        </div>
+
+        <div class="about-text">
+          <p>
+            Future Me is an opportunity discovery platform
+            initially focused on Ethiopian young people.
+            We bring scholarships, internships, exchange
+            programs and other opportunities into one accessible place.
+          </p>
+
+          <p>
+            Our goal is to help young people discover possibilities
+            beyond their immediate surroundings and take informed
+            steps towards their ambitions.
+          </p>
+
+          <a href="#discover" class="text-link">
+            Discover what's possible →
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+
+    <section class="final-cta">
+      <div class="container cta-content">
+
+        <span class="eyebrow">THE NEXT CHAPTER IS YOURS</span>
+
+        <h2>Don't just imagine what's possible. Explore it.</h2>
+
+        <p>
+          Your next opportunity might be closer than you think.
+        </p>
+
+        <a href="#discover" class="button button-light">
+          Explore opportunities ↗
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" id="contact">
+
+    <div class="container footer-main">
+
+      <div class="footer-brand">
+        <img src="assets/logo/logo.svg" alt="Future Me">
+        <p>Helping young people discover what's possible.</p>
+      </div>
+
+      <div class="footer-column">
+        <h4>Explore</h4>
+        <a href="#discover">Opportunities</a>
+        <a href="#categories">Categories</a>
+      </div>
+
+      <div class="footer-column">
+        <h4>Company</h4>
+        <a href="#about">About us</a>
+        <a href="mailto:hello@futureme.example">Contact</a>
+      </div>
+
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© <span id="currentYear"></span> Future Me</span>
+      <span>Discover. Explore. Grow.</span>
+    </div>
+
+  </footer>
+
+  <!-- OPPORTUNITY DETAIL MODAL -->
+
+  <dialog class="detail-dialog" id="detailDialog">
+    <div class="dialog-inner">
+
+      <button class="dialog-close" id="dialogClose"
+        aria-label="Close details">×</button>
+
+      <span class="eyebrow" id="detailCategory"></span>
+
+      <h2 id="detailTitle"></h2>
+
+      <p id="detailDescription"></p>
+
+      <div class="detail-meta" id="detailMeta"></div>
+
+      <p class="detail-note" id="detailNote"></p>
+
+      <a href="#" id="detailLink"
+        class="button button-primary"
+        target="_blank"
+        rel="noopener noreferrer">
+        Visit official website ↗
+      </a>
+
+    </div>
+  </dialog>
+
+</body>
+</html>
